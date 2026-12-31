@@ -9,7 +9,7 @@
   </p>
 
   <p align="center">
-    <a href="https://tiktok.com/@reonzy33" target="_blank">
+    <a href="https://tiktok.com/@reonzy2nd" target="_blank">
       <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=B7D7E8&borderColor=B7D7E8" alt="TikTok" />
     </a>
     <a href="https://instagram.com/reonzyyx" target="_blank">
